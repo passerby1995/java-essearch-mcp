@@ -33,5 +33,5 @@ The launcher requires Java 17 or newer. On first run, it downloads the matching 
 - `ES_API_KEY`: Elasticsearch API key.
 - `ES_MCP_CACHE_DIR`: optional jar cache directory.
 - `ES_MCP_JAR_URL`: optional override for the jar download URL.
-- `ES_MCP_REPOSITORY`: optional GitHub repository override, default `sunjunyao/java-essearch-mcp`.
+- `ES_MCP_REPOSITORY`: optional GitHub repository override, default `passerby1995/java-essearch-mcp`.
 - `ES_MCP_VERSION`: optional server version override.

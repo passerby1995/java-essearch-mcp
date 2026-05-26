@@ -30,16 +30,22 @@ mvn package
 
 ## 发布 npx 版本
 
-1. 创建 GitHub 仓库 `sunjunyao/java-essearch-mcp` 并推送代码。
-2. 打 tag 触发 GitHub Release，例如：
+1. 创建 GitHub 仓库 `passerby1995/java-essearch-mcp` 并推送代码。
+2. 推送 `main` 分支会触发 CI，只做构建和检查，不会创建 Release：
+
+```bash
+git push -u origin main
+```
+
+3. 打 tag 并推送 tag 会触发 Release workflow，例如：
 
 ```bash
 git tag v0.0.1
 git push origin v0.0.1
 ```
 
-3. Release workflow 会上传 `java-essearch-mcp-0.0.1.jar`。
-4. 发布 npm 包：
+4. Release workflow 会上传 `java-essearch-mcp-0.0.1.jar` 到 GitHub Release。
+5. 如需自动发布 npm 包，在 GitHub 仓库的 `Settings -> Secrets and variables -> Actions` 中新增 `NPM_TOKEN`。未配置时可以手动发布：
 
 ```bash
 cd npm
@@ -74,7 +80,7 @@ npm publish --access public
 }
 ```
 
-首次启动会从 `https://github.com/sunjunyao/java-essearch-mcp/releases` 下载对应版本 jar，并缓存到本机。运行机器需要安装 Java 17+。
+首次启动会从 `https://github.com/passerby1995/java-essearch-mcp/releases` 下载对应版本 jar，并缓存到本机。运行机器需要安装 Java 17+。
 
 ### 本地 jar 启动
 

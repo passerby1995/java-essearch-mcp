@@ -10,7 +10,7 @@ const packageJson = require("../package.json");
 
 const APP_NAME = "java-essearch-mcp";
 const MIN_JAVA_MAJOR = 17;
-const REPOSITORY = process.env.ES_MCP_REPOSITORY || "sunjunyao/java-essearch-mcp";
+const REPOSITORY = process.env.ES_MCP_REPOSITORY || "passerby1995/java-essearch-mcp";
 const VERSION = process.env.ES_MCP_VERSION || packageJson.version;
 const RELEASE_TAG = process.env.ES_MCP_RELEASE_TAG || `v${VERSION}`;
 const DEFAULT_JAR_URL =

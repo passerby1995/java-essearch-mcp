@@ -3,6 +3,7 @@ package com.passerby.mcp.esmcp;
 import com.passerby.mcp.esmcp.tool.ElasticsearchSearchTools;
 import jakarta.annotation.Resource;
 import lombok.extern.slf4j.Slf4j;
+import org.junit.Ignore;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -20,6 +21,7 @@ import java.util.Map;
 @RunWith(SpringRunner.class)
 @Slf4j
 @SpringBootTest
+@Ignore("Requires a local Elasticsearch instance and test index.")
 public class TestSearch {
     @Resource
     ElasticsearchSearchTools elasticsearchSearchTools;
