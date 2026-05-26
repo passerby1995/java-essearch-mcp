@@ -1,0 +1,27 @@
+{
+  "name": "@sunjunyao/es-mcp",
+  "version": "0.0.1",
+  "description": "npx launcher for the Java Elasticsearch MCP stdio server",
+  "bin": {
+    "es-mcp": "bin/es-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "elasticsearch",
+    "stdio",
+    "java"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunjunyao/java-essearch-mcp.git",
+    "directory": "npm"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

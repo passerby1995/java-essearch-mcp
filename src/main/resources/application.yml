@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: java-essearch-mcp
+  main:
+    banner-mode: off
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: java-essearch-mcp
+        version: 0.0.1
+        stdio: true
+        type: SYNC
+        annotation-scanner:
+          enabled: true
+
+logging:
+  file:
+    name: ${LOG_FILE:logs/java-essearch-mcp.log}
+  level:
+    root: ${LOG_LEVEL:INFO}
+    com.example.esmcp: ${APP_LOG_LEVEL:INFO}
+
+elasticsearch:
+  url: ${ES_URL:${ES_HOST:http://localhost:9200}}
+  username: ${ES_USERNAME:}
+  password: ${ES_PASSWORD:}
+  api-key: ${ES_API_KEY:}
+  connect-timeout: ${ES_CONNECT_TIMEOUT:5s}
+  socket-timeout: ${ES_SOCKET_TIMEOUT:30s}
